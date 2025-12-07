@@ -13,7 +13,7 @@ interface TravelDao {
     fun insert(travel: Travel)
 
     @Query("SELECT * FROM travels ORDER BY id DESC")
-    fun getAllTravels(): List<Travel>  // ← НЕ suspend!
+    fun getAllTravels(): List<Travel>
 
     @Delete
     fun delete(travel: Travel)
